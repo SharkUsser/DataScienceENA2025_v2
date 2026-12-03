@@ -310,6 +310,7 @@ def create_province_map(frame, names, theme, show_points=True):
             orientation="h", x=0.012, y=0.03, xanchor="left", yanchor="bottom",
             len=0.28, thickness=10, tickfont=dict(size=10, color=text_color),
         ),
+        textfont=dict(family=MAP_FONT),
     ))
 
     if show_points:
