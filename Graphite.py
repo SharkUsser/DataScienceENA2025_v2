@@ -252,7 +252,7 @@ def label_layer(points, size, color, **zoom_limits):
         symbol=dict(
             text="{name}",
             textposition="middle center",
-            textfont=dict(size=size, color=color, family=[MAP_FONT]),
+            textfont=dict(size=size, color=color, family=MAP_FONT),
         ),
         **zoom_limits,
     )
